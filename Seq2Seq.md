@@ -4,7 +4,7 @@ The internal state of the LSTM network before translation starts must represent 
 
 #AWS Setup
 
-Use bitfusion or similar prebuilt image. Data preparation takes several hours and doesn't use GPU so do this on a lowish-end instace (e.g. m4-xlarge) - higher disk I/O and network capacity may speed this up, but I suspect some performance tuning of the sample code startup may be possible. Training the default options for <https://github.com/stprior/tensorflow/blob/master/tensorflow/models/rnn/translate> took approx 30 hours on the lowest GPU-compute instance (p4.xlarge). Access to higher instances needs to be requested from amazon, and interestingly the spot instance price for larger instances is considerably more than the basic instance.
+Use bitfusion or similar prebuilt image. Data preparation takes several hours and doesn't use GPU so do this on a lowish-end instace (e.g. m4-xlarge) - higher disk I/O and network capacity may speed this up, but I suspect some performance tuning of the sample code startup may be possible. Training the default options for <https://github.com/stprior/tensorflow/blob/master/tensorflow/models/rnn/translate> took approx 30 hours on the lowest GPU-compute instance (p4.xlarge). Access to higher instances needs to be requested from amazon, and strangely the spot price for larger instances is considerably more than the standard price.
 
 #High Level 
 
