@@ -2,7 +2,7 @@
 
 ## Functional Discourse Grammar
 
-See <http://home.hum.uva.nl/fdg/index.html>. FDG includes a linguistic notation and associated theories, which describe both the form of a natural language, and how it is used. It aims to be applicable to any language and so does not make assumptions about the structure or function of words etc. The model used in FDG may be useful for natural language processing because it accounts for discourse and structures beyond a sentence.
+See <http://home.hum.uva.nl/fdg/index.html>. FDG includes a linguistic notation and associated theories, which describe both the form of a natural language, and how it is used. It aims to be applicable to any language and so does not make assumptions about the structure or function of words etc. The model used in FDG may be useful for natural language processing because it emphasises the interaction between two communicators in a discourse above the  structure of isolated utterances.
 
 ## Embedding Vectors
 
